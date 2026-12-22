@@ -9,7 +9,7 @@ const PROJECTS = [
   {
     slug: "nothingNotch",
     name: "DotNotch",
-    badge: "NOTHING OS 5.0",
+    badge: "DYNAMIC NOTCH",
     accent: "#18A96B",
     line1: "Dynamic Notch for Windows with Dot-Matrix clock,",
     line2: "live telemetry, Newsroom & 5 adaptive wallpapers.",
@@ -22,7 +22,7 @@ const PROJECTS = [
     badge: "WINDOWS APP",
     accent: "#D71921",
     line1: "Fast, minimalist Windows file explorer built with",
-    line2: "Nothing OS visual language and native Rust I/O.",
+    line2: "Dot-Matrix visual language and native Rust I/O.",
     tags: ["Tauri v2", "Rust", "Win32"],
     dots: 7,
   },
@@ -51,7 +51,7 @@ const PROJECTS = [
     name: "gestorArchivos",
     badge: ".NET 9 · WPF",
     accent: "#D97706",
-    line1: "Windows file & storage manager styled in Nothing",
+    line1: "Windows file & storage manager styled in Dot-Matrix",
     line2: "aesthetic with async scanning & safe Recycle Bin.",
     tags: ["C#", "WPF", ".NET 9"],
     dots: 7,
@@ -178,7 +178,7 @@ function buildHeroSvg(mode, stats) {
   const primaryGlow = mode === "dark" ? "#D71921" : "#18A96B";
   const secondaryGlow = mode === "dark" ? "#18A96B" : "#D71921";
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="252" viewBox="0 0 900 252" fill="none" role="img" aria-label="Ángel Velasco — Nothing OS 5.0 Developer Profile">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="252" viewBox="0 0 900 252" fill="none" role="img" aria-label="Ángel Velasco — Dot Matrix Developer Profile">
   <defs>
     <linearGradient id="bg-${mode}" x1="0" y1="0" x2="900" y2="252" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="${t.bgGradA}" />
@@ -219,9 +219,9 @@ function buildHeroSvg(mode, stats) {
     <!-- Top Dynamic Notch Pill -->
     <rect x="260" y="18" width="380" height="32" rx="16" fill="${t.notchBg}" stroke="${t.border}" stroke-width="1" />
     <circle cx="280" cy="34" r="4" fill="${t.accent}" class="live-dot" />
-    <text x="294" y="38" class="mono" font-size="11" font-weight="600" letter-spacing="1.4" fill="${t.fg}">NOTHING OS 5.0</text>
-    <text x="434" y="38" class="mono" font-size="11" fill="${t.muted}">·</text>
-    <text x="448" y="38" class="mono" font-size="11" letter-spacing="0.8" fill="${t.muted}">@ANGELVEAR · ESP</text>
+    <text x="294" y="38" class="mono" font-size="11" font-weight="600" letter-spacing="1.4" fill="${t.fg}">DOT MATRIX UI</text>
+    <text x="424" y="38" class="mono" font-size="11" fill="${t.muted}">·</text>
+    <text x="438" y="38" class="mono" font-size="11" letter-spacing="0.8" fill="${t.muted}">@ANGELVEAR · ESP</text>
     <circle cx="622" cy="34" r="3.5" fill="${t.accentSecondary}" />
 
     <!-- Main Identity -->
@@ -398,7 +398,7 @@ async function main() {
       );
     }
   }
-  console.log(`Generated ${2 + 2 + PROJECTS.length * 2} Nothing OS 5.0 SVGs in ${OUT_DIR}`);
+  console.log(`Generated ${2 + 2 + PROJECTS.length * 2} Dot-Matrix SVGs in ${OUT_DIR}`);
 }
 
 main();

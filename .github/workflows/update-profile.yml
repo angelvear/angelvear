@@ -1,4 +1,4 @@
-name: Update Nothing OS 5.0 Profile SVGs
+name: Update Dot Matrix Profile SVGs
 
 on:
   schedule:
@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: 22
 
-      - name: Regenerate Nothing OS 5.0 SVGs
+      - name: Regenerate Dot Matrix SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/generate-svgs.mjs
@@ -33,6 +33,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: sync live GitHub stats in Nothing OS 5.0 profile SVGs"
+            git commit -m "chore: sync live GitHub stats in profile SVGs"
             git push
           fi

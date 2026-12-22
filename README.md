@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Ángel Velasco — Nothing OS 5.0 Developer Profile" src="./assets/hero-dark.svg" width="100%" />
+  <img alt="Ángel Velasco — Dot Matrix Developer Profile" src="./assets/hero-dark.svg" width="100%" />
 </picture>
 
 <br/><br/>
@@ -15,7 +15,7 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/card-nothingNotch-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/card-nothingNotch-light.svg" />
-          <img alt="DotNotch — Nothing OS 5.0 Dynamic Notch for Windows" src="./assets/card-nothingNotch-dark.svg" width="100%" />
+          <img alt="DotNotch — Dynamic Notch for Windows" src="./assets/card-nothingNotch-dark.svg" width="100%" />
         </picture>
       </a>
     </td>
@@ -24,7 +24,7 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dotExplorer-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/card-dotExplorer-light.svg" />
-          <img alt="DotExplorer — Nothing OS Windows File Explorer" src="./assets/card-dotExplorer-dark.svg" width="100%" />
+          <img alt="DotExplorer — Minimalist Windows File Explorer" src="./assets/card-dotExplorer-dark.svg" width="100%" />
         </picture>
       </a>
     </td>
@@ -84,6 +84,6 @@
 [![Email](https://img.shields.io/badge/EMAIL-angelva96%40gmail.com-D71921?style=for-the-badge&logo=gmail&logoColor=white)](mailto:angelva96@gmail.com)
 [![GitHub](https://img.shields.io/badge/GITHUB-%40angelvear-15171F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/angelvear)
 
-<sub>Designed with a <b>Nothing OS 5.0</b> bento &amp; dot-matrix visual language · Auto-synced via GitHub Actions</sub>
+<sub>Designed with a <b>Dot Matrix</b> &amp; bento visual language · Auto-synced via GitHub Actions</sub>
 
 </div>

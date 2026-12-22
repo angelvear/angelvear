@@ -27,7 +27,7 @@
     <!-- Title & description -->
     <text x="24" y="64" class="sans" font-size="20" font-weight="700" letter-spacing="-0.3" fill="#121315">DotExplorer</text>
     <text x="24" y="87" class="sans" font-size="12.5" fill="#585C65">Fast, minimalist Windows file explorer built with</text>
-    <text x="24" y="105" class="sans" font-size="12.5" fill="#585C65">Nothing OS visual language and native Rust I/O.</text>
+    <text x="24" y="105" class="sans" font-size="12.5" fill="#585C65">Dot-Matrix visual language and native Rust I/O.</text>
 
     <!-- Bottom tags & dot meter -->
     <rect x="24" y="122" width="79" height="22" rx="11" fill="rgba(18,19,21,0.055)" stroke="rgba(18,19,21,0.08)" stroke-width="1" /><text x="63.4" y="136.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#121315">Tauri v2</text>

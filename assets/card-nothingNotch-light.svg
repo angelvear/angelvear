@@ -20,7 +20,7 @@
 
     <!-- Top row: badge + star + arrow -->
     <circle cx="30" cy="28" r="4" fill="#18A96B" />
-    <text x="41" y="32" class="mono" font-size="10" font-weight="600" letter-spacing="1.1" fill="#585C65">NOTHING OS 5.0</text>
+    <text x="41" y="32" class="mono" font-size="10" font-weight="600" letter-spacing="1.1" fill="#585C65">DYNAMIC NOTCH</text>
     <text x="386" y="32" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#585C65">★ 1</text>
     <text x="412" y="32" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#18A96B">↗</text>
 
