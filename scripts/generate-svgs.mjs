@@ -318,6 +318,15 @@ function buildStackSvg(mode) {
   const t = THEMES[mode];
   const cols = [
     {
+      title: "BACKEND",
+      accent: "#D97706",
+      items: [
+        { label: "Java / Spring Boot", dots: 7 },
+        { label: "C# / .NET", dots: 7 },
+        { label: "Bootstrap", dots: 7 },
+      ],
+    },
+    {
       title: "DESKTOP & SYSTEMS",
       accent: t.accent,
       items: [
@@ -348,37 +357,40 @@ function buildStackSvg(mode) {
 
   const colSvgs = cols
     .map((col, idx) => {
-      const x = 20 + idx * 290;
+      const colIdx = idx % 2;
+      const rowIdx = Math.floor(idx / 2);
+      const x = 20 + colIdx * 438;
+      const yBase = 20 + rowIdx * 168;
       const rows = col.items
         .map((it, r) => {
-          const y = 84 + r * 32;
-          return `<text x="${x + 18}" y="${y}" class="mono" font-size="11.5" font-weight="500" fill="${t.fg}">${esc(it.label)}</text>` +
-            renderDots(x + 186, y - 4, it.dots, 8, col.accent, t.dotOff, 2.7, 9.5);
+          const y = yBase + 64 + r * 30;
+          return `<text x="${x + 20}" y="${y}" class="mono" font-size="12" font-weight="500" fill="${t.fg}">${esc(it.label)}</text>` +
+            renderDots(x + 312, y - 4, it.dots, 8, col.accent, t.dotOff, 2.9, 10.5);
         })
         .join("\n    ");
 
-      return `<rect x="${x}" y="20" width="276" height="156" rx="20" fill="${t.surfaceInner}" stroke="${t.borderSoft}" stroke-width="1" />` +
-        `<circle cx="${x + 22}" cy="44" r="3.8" fill="${col.accent}" />` +
-        `<text x="${x + 33}" y="48" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="${t.muted}">${esc(col.title)}</text>` +
-        `<line x1="${x + 18}" y1="60" x2="${x + 258}" y2="60" stroke="${t.borderSoft}" stroke-width="1" />` +
+      return `<rect x="${x}" y="${yBase}" width="422" height="154" rx="20" fill="${t.surfaceInner}" stroke="${t.borderSoft}" stroke-width="1" />` +
+        `<circle cx="${x + 22}" cy="${yBase + 24}" r="3.8" fill="${col.accent}" />` +
+        `<text x="${x + 33}" y="${yBase + 28}" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="${t.muted}">${esc(col.title)}</text>` +
+        `<line x1="${x + 20}" y1="${yBase + 40}" x2="${x + 402}" y2="${yBase + 40}" stroke="${t.borderSoft}" stroke-width="1" />` +
         `\n    ${rows}`;
     })
     .join("\n  ");
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="196" viewBox="0 0 900 196" fill="none" role="img" aria-label="Tech Stack &amp; Telemetry">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="362" viewBox="0 0 900 362" fill="none" role="img" aria-label="Tech Stack &amp; Telemetry">
   <defs>
     <clipPath id="sclip-${mode}">
-      <rect x="2" y="2" width="896" height="192" rx="26" />
+      <rect x="2" y="2" width="896" height="358" rx="26" />
     </clipPath>
   </defs>
   <style>
     .mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
   </style>
   <g clip-path="url(#sclip-${mode})">
-    <rect x="2" y="2" width="896" height="192" rx="26" fill="${t.surface}" />
+    <rect x="2" y="2" width="896" height="358" rx="26" fill="${t.surface}" />
     ${colSvgs}
   </g>
-  <rect x="2" y="2" width="896" height="192" rx="26" stroke="${t.border}" stroke-width="1.2" />
+  <rect x="2" y="2" width="896" height="358" rx="26" stroke="${t.border}" stroke-width="1.2" />
 </svg>`;
 }
 
