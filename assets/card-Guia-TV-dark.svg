@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="164" viewBox="0 0 436 164" fill="none" role="img" aria-label="Guía TV">
+  <defs>
+    <radialGradient id="cglow-dark-Guia-TV" cx="0.92" cy="0.12" r="0.55">
+      <stop offset="0%" stop-color="#18A96B" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#18A96B" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="cclip-dark-Guia-TV">
+      <rect x="1.5" y="1.5" width="433" height="161" rx="22" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#cclip-dark-Guia-TV)">
+    <rect x="1.5" y="1.5" width="433" height="161" rx="22" fill="#15171F" />
+    <rect x="1.5" y="1.5" width="433" height="161" fill="url(#cglow-dark-Guia-TV)" />
+
+    <!-- Top row: badge + star + arrow -->
+    <circle cx="30" cy="28" r="4" fill="#18A96B" />
+    <text x="41" y="32" class="mono" font-size="10" font-weight="600" letter-spacing="1.1" fill="#9599A6">ZERO BACKEND</text>
+    <text x="386" y="32" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#9599A6">REPO</text>
+    <text x="412" y="32" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#18A96B">↗</text>
+
+    <!-- Title & description -->
+    <text x="24" y="64" class="sans" font-size="20" font-weight="700" letter-spacing="-0.3" fill="#F4F5F7">Guía TV</text>
+    <text x="24" y="87" class="sans" font-size="12.5" fill="#9599A6">100% client-side XMLTV guide with streaming</text>
+    <text x="24" y="105" class="sans" font-size="12.5" fill="#9599A6">DecompressionStream('.xml.gz') in pure JS.</text>
+
+    <!-- Bottom tags & dot meter -->
+    <rect x="24" y="122" width="94" height="22" rx="11" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.08)" stroke-width="1" /><text x="71.0" y="136.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#F4F5F7">Vanilla JS</text>
+    <rect x="125" y="122" width="56" height="22" rx="11" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.08)" stroke-width="1" /><text x="153.0" y="136.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#F4F5F7">XMLTV</text>
+    <rect x="188" y="122" width="54" height="22" rx="11" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.08)" stroke-width="1" /><text x="215.0" y="136.5" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#F4F5F7">Gzip</text>
+    <circle cx="334" cy="133" r="2.7" fill="#18A96B" /><circle cx="343.5" cy="133" r="2.7" fill="#18A96B" /><circle cx="353" cy="133" r="2.7" fill="#18A96B" /><circle cx="362.5" cy="133" r="2.7" fill="#18A96B" /><circle cx="372" cy="133" r="2.7" fill="#18A96B" /><circle cx="381.5" cy="133" r="2.7" fill="#18A96B" /><circle cx="391" cy="133" r="2.7" fill="#18A96B" /><circle cx="400.5" cy="133" r="2.7" fill="rgba(255,255,255,0.12)" />
+  </g>
+
+  <rect x="1.5" y="1.5" width="433" height="161" rx="22" stroke="rgba(255,255,255,0.12)" stroke-width="1.2" />
+</svg>
